@@ -1,0 +1,123 @@
+@media screen and (max-width: 575px){
+    .kl-right-design{
+        display: initial;
+    }
+    .kl-expertise{
+        display: initial;
+    }
+    .kl-list-problem, .kl-list-methode{
+        display: initial;
+    }
+    .kl-item-problem, .kl-item-methode{
+        margin-bottom: 30px;
+    }
+    .kl-bloc-offer{
+        display: initial;
+    }
+    .kl-bloc-different{
+        display: initial;
+    }
+    .kl-title-different {
+        margin-bottom: 30px;
+    }
+    .kl-content-different{
+        display: initial;
+    }
+    .kl-cta-hero{
+        display: initial;
+    }
+    .kl-btn-project a, .kl-btn-realisatioin a{
+        width: 100%;
+    }
+    .kl-btn-realisatioin {
+        margin-top: 30px;
+    }
+    .kl-img-hero{
+        margin-top: 30px;
+    }
+    .row {
+        margin-left: 13px;
+        margin-right: 13px;
+    }
+    .row>*{
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .kl-title-service h2, .kl-title-offer h2, .kl-title-for-whom h2{
+        max-width: 100%;
+    }
+    .kl-cta-agence{
+        margin-top: 30px;
+    }
+    .kl-cta-collab{
+        display: inline-block;
+    }
+    .kl-cta-rdv{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .kl-navbar-menu{
+        padding: 10px;
+        border-radius: 0;
+    }
+    .kl-navbar-menu button {
+        padding: 0;
+    }
+    .kl-content-hero h1 {
+        font-size: 47px;
+    }
+    .kl-bloc-form-contact{
+        padding: 30px;
+    }
+    .kl-bloc-info-form-contact{
+        padding: 30px;
+    }
+    .kl-txt-utc{
+        display: initial;
+    }
+    .kl-txt-utc span{
+        display: inline-block;
+    }
+    .kl-btn-form-contact{
+        font-size: 12px;
+    }
+    .bloc-functions-project{
+        padding-left: 0;
+    }
+    .kl-bloc-cta-realisation{
+        display: initial !important;
+    }
+    .kl-bloc-about-realisation:after{
+        content: none;
+    }
+    .kl-txt-cta-realisation{
+        display: initial !important;
+    }
+    .kl-btn-cta {
+        margin-top: 30px;
+    }
+}
+@media screen and (max-width: 991px){
+    .navbar-toggler-icon{
+        background-image: url(../assets/images/burger-menu.webp);
+    }
+    .kl-navbar-menu{
+        border-radius: 20px;
+    }
+}
+@media screen and (min-width: 576px) and (max-width: 767px){
+    .kl-bloc-different{
+        display: initial;
+    }
+    .kl-img-hero{
+        margin-top: 30px;
+    }
+    .kl-cta-agence{
+        margin-top: 30px;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 991px){
+    .kl-img-hero{
+        margin-top: 30px;
+    }
+}
