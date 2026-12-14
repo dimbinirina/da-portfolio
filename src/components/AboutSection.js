@@ -48,7 +48,7 @@ export default function AboutSection() {
                             </div>
 
                             <div className="kl-cta-about">
-                                <a href="#">
+                                <a href="/contact">
                                     Demander un devis
                                 </a>
                             </div>

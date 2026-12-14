@@ -154,7 +154,7 @@ ul{list-style: none;}
 .kl-menu li a:hover {
     color: var(--red) !important;
 }
-.kl-menu li.active a {
+.kl-menu li a.active {
     color: var(--red) !important;
 }
 .kl-cta-calendly {
@@ -829,7 +829,7 @@ ul{list-style: none;}
 }
 .btn-see-mor-portfolio {margin-top: 50px;}
 .btn-see-mor-portfolio a {text-transform: uppercase;font-size: 16px;color: #212121 !important;font-weight: 700;letter-spacing: 2px;text-decoration: none !important;display: inline-block;
-transition: 0.5s;border: solid 1px #212121;padding: 10px 31px;border-radius: 100px;}
+transition: 0.5s;border: solid 1px #212121;padding: 10px 31px;border-radius: 100px; cursor: pointer;}
 .btn-see-mor-portfolio a:hover{background-color: var(--red); border: solid 1px var(--red); color: #fff !important;}
 .hidden-portfolio {display: none;}
 .kl-testimonial{
@@ -1522,13 +1522,6 @@ transition: 0.5s;border: solid 1px #212121;padding: 10px 31px;border-radius: 100
     max-width: 560px;
     color: var(--mut);
 }
-.kl-info-hero-contact {
-    display: flex;
-    justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    margin-top: 36px;
-}
 .kl-info-hero-contact a {
     display: flex;
     align-items: center;
@@ -1541,6 +1534,7 @@ transition: 0.5s;border: solid 1px #212121;padding: 10px 31px;border-radius: 100
     font-size: 15px;
     color: #000;
     text-decoration: none;
+    margin-bottom: 35px;
 }
 span.ic {
     width: 42px;

@@ -26,7 +26,7 @@ export default function Hero() {
 
                             <div className="kl-cta-hero">
                                 <div className="kl-btn-project">
-                                    <a href="#">
+                                    <a href="/contact">
                                         Discutons de votre projet
                                     </a>
                                 </div>

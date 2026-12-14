@@ -40,19 +40,19 @@ export default function Footer() {
                     <h4>Liens rapide</h4>
                     <ul className="kl-list-use">
                         <li>
-                            <a className="nav-link" href="#">A propos</a>
+                            <a className="nav-link" href="/a-propos">A propos</a>
                         </li>
                         <li>
-                            <a className="nav-link" href="#">Pour qui</a>
+                            <a className="nav-link" href="/#id-for-whom">Pour qui</a>
                         </li>
                         <li>
-                            <a className="nav-link" href="#">Réalisations</a>
+                            <a className="nav-link" href="/#id-portfolio">Réalisations</a>
                         </li>
                         <li>
-                            <a className="nav-link" href="#">Tarifs</a>
+                            <a className="nav-link" href="/#id-tarif">Tarifs</a>
                         </li>
                         <li>
-                            <a className="nav-link" href="#">Contact</a>
+                            <a className="nav-link" href="/contact">Contact</a>
                         </li>
                     </ul>
                 </div>

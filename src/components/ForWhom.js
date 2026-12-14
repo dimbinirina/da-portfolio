@@ -34,7 +34,7 @@ export default function ForWhom() {
 
                             <div className="col-lg-2">
                                 <div className="kl-cta-agence">
-                                    <a href="#" target="">
+                                    <a href="/contact" target="">
                                         Parlons-en
                                     </a>
                                 </div>

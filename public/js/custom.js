@@ -74,117 +74,93 @@ $(document).ready(function () {
     });
 
     /* =========================
-       NAV ACTIVE SCROLL
-    ==========================*/
-    var sections = $('section'),
-        nav = $('.navbar-menu, .kl-list-use'),
-        nav_height = 130;
+   NAV ACTIVE
+==========================*/
 
-    $(window).on('scroll', function () {
+function updateNavActive() {
 
-        var cur_pos = $(this).scrollTop();
+    const navLinks = document.querySelectorAll(
+        '.navbar-menu a, .kl-list-use a'
+    );
 
-        sections.each(function () {
-            var top = $(this).offset().top - nav_height,
-                bottom = top + $(this).outerHeight();
+    const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    const isHome = currentPath === '/';
 
-            if (cur_pos >= top && cur_pos <= bottom) {
-                nav.find('a').removeClass('active');
-                sections.removeClass('active');
+    // Retirer toutes les classes active
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+    });
 
-                $(this).addClass('active');
-                nav.find('a[href="#' + $(this).attr('id') + '"]').addClass('active');
+    // Déterminer la section actuellement visible
+    let currentSection = null;
+
+    if (isHome) {
+        const sections = document.querySelectorAll('section[id]');
+        const scrollPosition = window.scrollY + 150;
+
+        sections.forEach(section => {
+            if (section.offsetTop <= scrollPosition) {
+                currentSection = section.id;
             }
         });
-    });
-
-    /* =========================
-       NAV CLICK
-    ==========================*/
-    nav.find('a').on('click', function () {
-        var $el = $(this),
-            id = $el.attr('href');
-
-        if (!id || !$(id).length) return;
-
-        $('html, body').animate({
-            scrollTop: $(id).offset().top - nav_height
-        }, 1000);
-
-        return false;
-    });
-
-    /* =========================
-       SLICK
-    ==========================*/
-    if ($.fn.slick) {
-
-        $('.kl-list-slide-competence').slick({
-            infinite: true,
-            slidesToShow: 8,
-            slidesToScroll: 1,
-            autoplay: true,
-            autoplaySpeed: 0,
-            arrows: false,
-            speed: 3000,
-            cssEase: 'linear',
-            responsive: [
-                {
-                    breakpoint: 768,
-                    settings: { slidesToShow: 3 }
-                },
-                {
-                    breakpoint: 992,
-                    settings: { slidesToShow: 5 }
-                }
-            ]
-        });
-
-        $('.kl-list-testimonial').slick({
-            infinite: true,
-            autoplay: true,
-            slidesToShow: 1,
-            slidesToScroll: 1,
-            arrows: false,
-            centerPadding: '20px',
-            responsive: [
-                {
-                    breakpoint: 768
-                }
-            ]
-        });
-
     }
+
+    // Gérer les liens du menu
+    navLinks.forEach(link => {
+
+        const url = new URL(link.href, window.location.href);
+
+        const linkPath = url.pathname.replace(/\/+$/, '') || '/';
+
+        // Lien vers une section de la page d'accueil
+        if (isHome && linkPath === '/' && url.hash) {
+
+            if (url.hash === '#' + currentSection) {
+                link.classList.add('active');
+            }
+
+            return;
+        }
+
+        // Lien vers une page React
+        if (linkPath === currentPath && !url.hash) {
+            link.classList.add('active');
+        }
+
+    });
+}
+
+// Au chargement
+updateNavActive();
+
+// Au scroll
+window.addEventListener('scroll', updateNavActive);
+
+// Au changement de page via React Router
+document.addEventListener('click', function (event) {
+
+    const link = event.target.closest(
+        '.navbar-menu a, .kl-list-use a'
+    );
+
+    if (link) {
+        setTimeout(updateNavActive, 100);
+    }
+
+});
+
+// Navigation précédent / suivant
+window.addEventListener('popstate', updateNavActive);
+window.addEventListener('hashchange', updateNavActive);
+
 
     /* =========================
        PORTFOLIO
     ==========================*/
-    function checkRealisationCount() {
-        var hiddenItems = $('.hidden-portfolio');
-        var totalItems = $('.bloc-portfolio').length;
-
-        if (totalItems <= 6) {
-            $('#see-more').hide();
-        } else {
-            $('#see-more').show();
-        }
-    }
 
     $('#see-more').click(function () {
         $('.hidden-portfolio').slideDown().removeClass('hidden-portfolio');
         $('#see-more').fadeOut();
     });
-
-    checkRealisationCount();
-    
-    if (typeof GLightbox !== 'undefined') {
-
-        const lightbox = GLightbox({
-            selector: '.glightbox',
-            touchNavigation: true,
-            loop: true
-        });
-
-    }
 
 });
