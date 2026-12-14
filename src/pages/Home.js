@@ -1,5 +1,5 @@
 import React from "react";
-import Slick_competence from "../components/Slick_competence";
+import SlickCompetence from "../components/SlickCompetence";
 import Hero from "../components/Hero";
 import CreateDesign from "../components/CreateDesign"
 import AboutSection from "../components/AboutSection";
@@ -18,7 +18,7 @@ export default function Home() {
     return ( 
         <>      
             <Hero />
-            <Slick_competence />
+            <SlickCompetence />
             <CreateDesign />
             <AboutSection />
             <Service />

@@ -17,7 +17,7 @@ import SassLogo from "../assets/images/competence/sass.webp";
 import SymfonyLogo from "../assets/images/competence/symfony.webp";
 import WpLogo from "../assets/images/competence/wordpress.webp";
 
-export default function Slick_competence() {
+export default function SlickCompetence() {
 
     const sliderRef = useRef(null);
 

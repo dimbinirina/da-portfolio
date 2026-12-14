@@ -1,5 +1,5 @@
 import HeroAbout from "../components/HeroAbout";
-import Slick_competence from "../components/Slick_competence";
+import Slick_competence from "../components/SlickCompetence";
 import Resume from "../components/Resume";
 import IntroAbout from "../components/IntroAbout";
 import EtapeCle from "../components/EtapeCle";

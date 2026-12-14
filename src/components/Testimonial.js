@@ -3,7 +3,7 @@ import ImgtestimonialHaga from "../assets/images/temoignage/haga.jpg"
 
 export default function Testimonial() {
 
-    const [testimonials, setTestimonials] = useState([
+    const [testimonials] = useState([
         {
             id: 1,
             content: "Dimbinirina Aimé possède une expertise approfondie de WordPress et adopte une approche très collaborative. Il a su écouter nos besoins parfois vagues et les transformer en une solution sur mesure. Il est réactif et propose toujours des solutions créatives. Je le recommande vivement pour des projets complexes.",

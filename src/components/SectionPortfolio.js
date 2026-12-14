@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import portfolioData from "../data/portfolioData";
 
 export default function SectionPortfolio() {
-    const [showAllPortfolio, setShowAllPortfolio] = useState(false);
+    const [showAllPortfolio] = useState(false);
 
     return (
         <section id="id-portfolio" className="kl-portfolio active">
