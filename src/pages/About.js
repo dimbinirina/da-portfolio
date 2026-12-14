@@ -1,5 +1,5 @@
 import HeroAbout from "../components/HeroAbout";
-import Slick_competence from "../components/SlickCompetence";
+import SlickCompetence from "../components/SlickCompetence";
 import Resume from "../components/Resume";
 import IntroAbout from "../components/IntroAbout";
 import EtapeCle from "../components/EtapeCle";
@@ -11,7 +11,7 @@ export default function About() {
     return ( 
         <>      
             <HeroAbout />
-            <Slick_competence />
+            <SlickCompetence />
             <Resume />
             <IntroAbout />
             <EtapeCle />
